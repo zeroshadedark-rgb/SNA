@@ -1,0 +1,7 @@
+{
+  "appId": "com.sna.app",
+  "appName": "SNA",
+  "webDir": "www",
+  "backgroundColor": "#03050c",
+  "android": { "allowMixedContent": false }
+}
